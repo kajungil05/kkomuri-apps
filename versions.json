@@ -1,0 +1,37 @@
+{
+  "home": {
+    "version": "2.9",
+    "code": 22,
+    "file": "home/kkomuri-2.9.apk",
+    "size": 8215097,
+    "sha256": "ebd7585c2652498f2dffafb2e6b397224f86dd417ba155a03d604379b6497d2a"
+  },
+  "home-plain": {
+    "version": "2.9",
+    "code": 22,
+    "file": "home/kkomuri-2.9-plain.apk",
+    "size": 8210938,
+    "sha256": "ecf25e55d29933119f2ee1c79e81dacf942d98138ddcc547e284eb44e57babc1"
+  },
+  "lite": {
+    "version": "1.4",
+    "code": 5,
+    "file": "lite/kkomuri-lite-1.4.apk",
+    "size": 2630561,
+    "sha256": "6083ce3d4ef94ad6bd98b04c6ad4a533a3bab80ea1743b3c101f48c33ba86f0d"
+  },
+  "run": {
+    "version": "1.10",
+    "code": 11,
+    "file": "run/kkomuri-run-1.10.apk",
+    "size": 7076601,
+    "sha256": "25259018f66165dfda367ca0f582a5a11c164de91010e40b523b638ae3f62a21"
+  },
+  "pc": {
+    "version": "2.6",
+    "code": 26,
+    "file": "pc/kkomuri-pc-2.6.exe",
+    "size": 34907648,
+    "sha256": "47800e13d6b4f4eac7cc5372081466d3ccd44807246786d5a42946bf750cdf84"
+  }
+}
