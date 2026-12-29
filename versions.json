@@ -14,11 +14,11 @@
     "sha256": "ecf25e55d29933119f2ee1c79e81dacf942d98138ddcc547e284eb44e57babc1"
   },
   "lite": {
-    "version": "1.4",
-    "code": 5,
-    "file": "lite/kkomuri-lite-1.4.apk",
-    "size": 2630561,
-    "sha256": "6083ce3d4ef94ad6bd98b04c6ad4a533a3bab80ea1743b3c101f48c33ba86f0d"
+    "version": "1.5",
+    "code": 6,
+    "file": "lite/kkomuri-lite-1.5.apk",
+    "size": 2593446,
+    "sha256": "e980ae9362d04fb619bfd9fecf97f9d83456acc2a6060cc29118491a8727d375"
   },
   "run": {
     "version": "1.10",
